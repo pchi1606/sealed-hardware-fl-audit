@@ -1,0 +1,86 @@
+      0.0s fresh census runner; stage enumerate; out /content/census-out
+     17.1s enumerate 021205b2: FAILED (request failed after 4 attempts); status counts {'400': 4}; stopping
+      0.0s fresh census runner; stage enumerate; out /content/census-out
+      0.1s enumerate 021205b2: 3 UUIDs filed
+      0.1s enumerate 0b4fcf07: 47 UUIDs filed
+      4.8s enumerate 2bb537ad: 410225 UUIDs filed
+      4.8s enumerate 2c17376f: 0 UUIDs filed
+      4.9s enumerate 30cab9ee: 0 UUIDs filed
+      5.7s enumerate 3ebd2cd4: 34159 UUIDs filed
+      5.8s enumerate 48877c9b: 0 UUIDs filed
+      5.9s enumerate 49140964: 8 UUIDs filed
+      6.2s enumerate 4d41c79b: 12077 UUIDs filed
+      7.4s enumerate 5aac231c: 52098 UUIDs filed
+      7.4s enumerate 8546b897: 46 UUIDs filed
+      7.4s enumerate 927bca59: 0 UUIDs filed
+      7.5s enumerate 98fc8ad4: 53 UUIDs filed
+      7.5s enumerate a19ea774: 85 UUIDs filed
+      7.6s enumerate aafd4d5a: 45 UUIDs filed
+      7.6s enumerate e40567d2: 0 UUIDs filed
+      7.7s enumerate e5b8b89b: 0 UUIDs filed
+      7.7s enumerate ea0d1f8f: 132 UUIDs filed
+      7.9s enumerate ee9911ad: 4621 UUIDs filed
+      7.9s enumerate complete: 513599 UUIDs across 19 keys
+      0.0s fresh census runner; stage retrieve; out /content/census-out
+      0.0s retrieve 021205b2: 0 recorded, 3 to fetch in 1 batches
+      0.9s retrieve 021205b2: status counts {}
+      0.9s retrieve 0b4fcf07: 0 recorded, 47 to fetch in 5 batches
+      2.7s retrieve 0b4fcf07: status counts {}
+      3.2s retrieve 2bb537ad: 0 recorded, 410225 to fetch in 41023 batches
+   6600.6s retrieve 2bb537ad: status counts {'502': 4}
+   6600.6s SOFT STOP: ceiling approaching; 301990 records this session; re-run the retrieve stage to resume
+      0.0s fresh census runner; stage enumerate; out /content/census-out
+      0.0s enumerate 021205b2: already filed (3 UUIDs); skipped
+      0.0s enumerate 0b4fcf07: already filed (47 UUIDs); skipped
+      0.2s enumerate 2bb537ad: already filed (410225 UUIDs); skipped
+      0.2s enumerate 2c17376f: already filed (0 UUIDs); skipped
+      0.2s enumerate 30cab9ee: already filed (0 UUIDs); skipped
+      0.2s enumerate 3ebd2cd4: already filed (34159 UUIDs); skipped
+      0.2s enumerate 48877c9b: already filed (0 UUIDs); skipped
+      0.2s enumerate 49140964: already filed (8 UUIDs); skipped
+      0.2s enumerate 4d41c79b: already filed (12077 UUIDs); skipped
+      0.2s enumerate 5aac231c: already filed (52098 UUIDs); skipped
+      0.2s enumerate 8546b897: already filed (46 UUIDs); skipped
+      0.2s enumerate 927bca59: already filed (0 UUIDs); skipped
+      0.2s enumerate 98fc8ad4: already filed (53 UUIDs); skipped
+      0.2s enumerate a19ea774: already filed (85 UUIDs); skipped
+      0.2s enumerate aafd4d5a: already filed (45 UUIDs); skipped
+      0.2s enumerate e40567d2: already filed (0 UUIDs); skipped
+      0.2s enumerate e5b8b89b: already filed (0 UUIDs); skipped
+      0.2s enumerate ea0d1f8f: already filed (132 UUIDs); skipped
+      0.2s enumerate ee9911ad: already filed (4621 UUIDs); skipped
+      0.2s enumerate complete: 513599 UUIDs across 19 keys
+      0.0s fresh census runner; stage retrieve; out /content/census-out
+      0.0s retrieve 021205b2: complete (3 records)
+      0.0s retrieve 0b4fcf07: complete (47 records)
+      2.3s retrieve 2bb537ad: 301940 recorded, 108285 to fetch in 10829 batches
+   2485.2s retrieve 2bb537ad: status counts {}
+   2485.2s retrieve 2c17376f: complete (0 records)
+   2485.2s retrieve 30cab9ee: complete (0 records)
+   2485.3s retrieve 3ebd2cd4: 0 recorded, 34159 to fetch in 3416 batches
+   3080.8s retrieve 3ebd2cd4: status counts {}
+   3080.8s retrieve 48877c9b: complete (0 records)
+   3080.8s retrieve 49140964: 0 recorded, 8 to fetch in 1 batches
+   3081.5s retrieve 49140964: status counts {}
+   3081.5s retrieve 4d41c79b: 0 recorded, 12077 to fetch in 1208 batches
+   3327.8s retrieve 4d41c79b: status counts {}
+   3327.8s retrieve 5aac231c: 0 recorded, 52098 to fetch in 5210 batches
+   4370.3s retrieve 5aac231c: status counts {}
+   4370.3s retrieve 8546b897: 0 recorded, 46 to fetch in 5 batches
+   4372.3s retrieve 8546b897: status counts {}
+   4372.3s retrieve 927bca59: complete (0 records)
+   4372.3s retrieve 98fc8ad4: 0 recorded, 53 to fetch in 6 batches
+   4373.5s retrieve 98fc8ad4: status counts {}
+   4373.5s retrieve a19ea774: 0 recorded, 85 to fetch in 9 batches
+   4374.9s retrieve a19ea774: status counts {}
+   4374.9s retrieve aafd4d5a: 0 recorded, 45 to fetch in 5 batches
+   4380.7s retrieve aafd4d5a: status counts {}
+   4380.7s retrieve e40567d2: complete (0 records)
+   4380.7s retrieve e5b8b89b: complete (0 records)
+   4380.7s retrieve ea0d1f8f: 0 recorded, 132 to fetch in 14 batches
+   4383.8s retrieve ea0d1f8f: status counts {}
+   4383.8s retrieve ee9911ad: 0 recorded, 4621 to fetch in 463 batches
+   4537.0s retrieve ee9911ad: status counts {}
+   4537.0s retrieve complete: 513599 records in 11137.6s cumulative (46.11/s vs the measured 47.19/s)
+      0.0s fresh census runner; stage finalize; out /content/census-out
+     11.0s finalize: census date 2026-12-05, window ['2026-12-05', '2026-12-05'], 513599 records, outcomes {'served': 513599, 'not_served': 0, 'indeterminate': 0}

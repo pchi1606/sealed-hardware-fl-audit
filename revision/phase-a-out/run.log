@@ -1,0 +1,3 @@
+      0.0s sampled-grade runner starting; checker lock a2d4572afe1b...
+     19.1s Phase A: M=220408 of 513599 placeable (coverage 0.429144); discharged=False
+     19.1s Phase A contingency: STEP DOES NOT DISCHARGE: M below 50 percent of the evidence-base total; B-R9 carries whole (AM-11(d)).

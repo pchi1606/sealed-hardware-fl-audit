@@ -1,0 +1,242 @@
+{
+ "pilot": "S3 revision Step 0 pilot, attempt 3 (Colab), arm (g) packet evidence; workers fixed at 4 by the author's ruling 2026-12-03 (the error-free level in both prior attempts' tuning data)",
+ "endpoint": "POST https://rekor.sigstore.dev/api/v1/log/entries/retrieve",
+ "python": "3.13.18",
+ "phase_a_batch_probes": {
+  "10": {
+   "status": 200,
+   "returned": 10
+  },
+  "25": {
+   "status": 422,
+   "body": "{\"code\":611,\"message\":\"logIndexes in body should have at most 10 items\"}"
+  },
+  "50": {
+   "status": 422,
+   "body": "{\"code\":611,\"message\":\"logIndexes in body should have at most 10 items\"}"
+  },
+  "100": {
+   "status": 422,
+   "body": "{\"code\":611,\"message\":\"logIndexes in body should have at most 10 items\"}"
+  }
+ },
+ "largest_accepted_batch": 10,
+ "phase_b_confirmation": {
+  "start": 550000000,
+  "requested": 5000,
+  "fetched": 5000,
+  "missing": 0,
+  "failed_requests": 0,
+  "attempts": 500,
+  "seconds": 90.22,
+  "rate_per_s": 55.42,
+  "error_share": 0.0,
+  "failed_by_status": {}
+ },
+ "chosen_workers": 4,
+ "phase_d_checkpoint_resume": {
+  "reference_fetched": 10000,
+  "pre_fetched": 5000,
+  "post_fetched": 5000,
+  "overlap_count": 0,
+  "union_fetched": 10000,
+  "union_equals_reference": true,
+  "no_gap_no_overlap": true,
+  "reference_stats": {
+   "start": 650000000,
+   "requested": 10000,
+   "fetched": 10000,
+   "missing": 0,
+   "failed_requests": 0,
+   "attempts": 1000,
+   "seconds": 150.32,
+   "rate_per_s": 66.53,
+   "error_share": 0.0,
+   "failed_by_status": {}
+  },
+  "pre_stats": {
+   "start": 650000000,
+   "requested": 5000,
+   "fetched": 5000,
+   "missing": 0,
+   "failed_requests": 0,
+   "attempts": 500,
+   "seconds": 113.24,
+   "rate_per_s": 44.15,
+   "error_share": 0.0,
+   "failed_by_status": {}
+  },
+  "post_stats": {
+   "start": 650005000,
+   "requested": 5000,
+   "fetched": 5000,
+   "missing": 0,
+   "failed_requests": 0,
+   "attempts": 500,
+   "seconds": 102.81,
+   "rate_per_s": 48.63,
+   "error_share": 0.0,
+   "failed_by_status": {}
+  }
+ },
+ "phase_c_main_span": {
+  "span": [
+   450000000,
+   450100000
+  ],
+  "segments": [
+   {
+    "start": 450000000,
+    "requested": 10000,
+    "fetched": 10000,
+    "missing": 0,
+    "failed_requests": 0,
+    "attempts": 1000,
+    "seconds": 171.78,
+    "rate_per_s": 58.21,
+    "error_share": 0.0,
+    "failed_by_status": {},
+    "segment": 0
+   },
+   {
+    "start": 450010000,
+    "requested": 10000,
+    "fetched": 10000,
+    "missing": 0,
+    "failed_requests": 0,
+    "attempts": 1001,
+    "seconds": 243.76,
+    "rate_per_s": 41.02,
+    "error_share": 0.0,
+    "failed_by_status": {
+     "502": 1
+    },
+    "segment": 1
+   },
+   {
+    "start": 450020000,
+    "requested": 10000,
+    "fetched": 10000,
+    "missing": 0,
+    "failed_requests": 0,
+    "attempts": 1000,
+    "seconds": 180.17,
+    "rate_per_s": 55.5,
+    "error_share": 0.0,
+    "failed_by_status": {
+     "502": 1
+    },
+    "segment": 2
+   },
+   {
+    "start": 450030000,
+    "requested": 10000,
+    "fetched": 10000,
+    "missing": 0,
+    "failed_requests": 0,
+    "attempts": 1000,
+    "seconds": 161.74,
+    "rate_per_s": 61.83,
+    "error_share": 0.0,
+    "failed_by_status": {
+     "502": 1
+    },
+    "segment": 3
+   },
+   {
+    "start": 450040000,
+    "requested": 10000,
+    "fetched": 10000,
+    "missing": 0,
+    "failed_requests": 0,
+    "attempts": 1000,
+    "seconds": 231.71,
+    "rate_per_s": 43.16,
+    "error_share": 0.0,
+    "failed_by_status": {
+     "502": 1
+    },
+    "segment": 4
+   },
+   {
+    "start": 450050000,
+    "requested": 10000,
+    "fetched": 10000,
+    "missing": 0,
+    "failed_requests": 0,
+    "attempts": 1000,
+    "seconds": 249.22,
+    "rate_per_s": 40.13,
+    "error_share": 0.0,
+    "failed_by_status": {
+     "502": 1
+    },
+    "segment": 5
+   },
+   {
+    "start": 450060000,
+    "requested": 10000,
+    "fetched": 10000,
+    "missing": 0,
+    "failed_requests": 0,
+    "attempts": 1000,
+    "seconds": 149.2,
+    "rate_per_s": 67.02,
+    "error_share": 0.0,
+    "failed_by_status": {
+     "502": 1
+    },
+    "segment": 6
+   },
+   {
+    "start": 450070000,
+    "requested": 10000,
+    "fetched": 10000,
+    "missing": 0,
+    "failed_requests": 0,
+    "attempts": 1000,
+    "seconds": 256.84,
+    "rate_per_s": 38.94,
+    "error_share": 0.0,
+    "failed_by_status": {
+     "502": 1
+    },
+    "segment": 7
+   },
+   {
+    "start": 450080000,
+    "requested": 10000,
+    "fetched": 10000,
+    "missing": 0,
+    "failed_requests": 0,
+    "attempts": 1000,
+    "seconds": 193.23,
+    "rate_per_s": 51.75,
+    "error_share": 0.0,
+    "failed_by_status": {
+     "502": 1
+    },
+    "segment": 8
+   },
+   {
+    "start": 450090000,
+    "requested": 10000,
+    "fetched": 10000,
+    "missing": 0,
+    "failed_requests": 0,
+    "attempts": 1000,
+    "seconds": 281.29,
+    "rate_per_s": 35.55,
+    "error_share": 0.0,
+    "failed_by_status": {
+     "502": 1
+    },
+    "segment": 9
+   }
+  ],
+  "total_fetched": 100000,
+  "segments_completed": 10
+ },
+ "elapsed_seconds": 2577.7,
+ "ceiling_seconds": 7200
+}

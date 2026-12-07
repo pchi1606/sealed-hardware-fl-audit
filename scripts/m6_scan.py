@@ -10,7 +10,7 @@ window via the log route; membership = body public-key SHA-256 fingerprint
 import base64, hashlib, json, re, glob, sys, time, urllib.request, urllib.error, os
 
 API = "https://rekor.sigstore.dev/api/v1"
-REPO = "/home/hatch/workspace/gap-papers/s3-sealed-audit/code/cfc-repo"
+REPO = "<withheld-local-path>/code/cfc-repo"
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "m6_scan_state.json")
 CANDIDATES = {"4d41c79b": "Google App policy", "3ebd2cd4": "Gboard policy 1"}

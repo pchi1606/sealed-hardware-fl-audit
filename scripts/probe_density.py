@@ -9,7 +9,7 @@ size a bounded whole-log window scan.
 import base64, hashlib, json, re, glob, sys, time, urllib.request
 
 API = "https://rekor.sigstore.dev/api/v1"
-REPO = "/home/hatch/workspace/gap-papers/s3-sealed-audit/code/cfc-repo"
+REPO = "<withheld-local-path>/code/cfc-repo"
 TARGETS = {
     "3ebd2cd4": "Gboard policy 1",
     "2bb537ad": "Private Compute Services policy",
@@ -110,7 +110,7 @@ def main():
                        "sample_rows": rows}
         print(f"{label}: index={n} sampled={len(rows)} kinds={kinds} fp_match={match}/{len(rows)} "
               f"median_gap={out[prefix]['median_gap']} projection={proj}", file=sys.stderr)
-    json.dump(out, open("/home/hatch/workspace/gap-papers/s3-sealed-audit/battery/panel-2026-11-05/round12/probe_density_out.json", "w"), indent=1)
+    json.dump(out, open("<withheld-local-path>/battery/panel-2026-11-05/round12/probe_density_out.json", "w"), indent=1)
 
 if __name__ == "__main__":
     main()

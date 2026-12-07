@@ -1,0 +1,306 @@
+{
+ "pilot": "S3 revision Step 0 pilot, attempt 2 (Colab), arm (g) packet evidence",
+ "endpoint": "POST https://rekor.sigstore.dev/api/v1/log/entries/retrieve",
+ "python": "3.13.18",
+ "phase_a_batch_probes": {
+  "10": {
+   "status": 200,
+   "returned": 10
+  },
+  "25": {
+   "status": 422,
+   "body": "{\"code\":611,\"message\":\"logIndexes in body should have at most 10 items\"}"
+  },
+  "50": {
+   "status": 422,
+   "body": "{\"code\":611,\"message\":\"logIndexes in body should have at most 10 items\"}"
+  },
+  "100": {
+   "status": 422,
+   "body": "{\"code\":611,\"message\":\"logIndexes in body should have at most 10 items\"}"
+  }
+ },
+ "largest_accepted_batch": 10,
+ "phase_b_tuning": {
+  "1": {
+   "start": 500000000,
+   "requested": 5000,
+   "fetched": 5000,
+   "missing": 0,
+   "failed_requests": 0,
+   "attempts": 500,
+   "seconds": 248.26,
+   "rate_per_s": 20.14,
+   "error_share": 0.0,
+   "failed_by_status": {}
+  },
+  "4": {
+   "start": 500000000,
+   "requested": 5000,
+   "fetched": 5000,
+   "missing": 0,
+   "failed_requests": 0,
+   "attempts": 500,
+   "seconds": 62.03,
+   "rate_per_s": 80.61,
+   "error_share": 0.0,
+   "failed_by_status": {}
+  },
+  "8": {
+   "start": 500000000,
+   "requested": 5000,
+   "fetched": 4940,
+   "missing": 60,
+   "failed_requests": 6,
+   "attempts": 545,
+   "seconds": 58.93,
+   "rate_per_s": 83.83,
+   "error_share": 0.0132,
+   "failed_by_status": {
+    "429": 51
+   }
+  },
+  "16": {
+   "start": 500000000,
+   "requested": 5000,
+   "fetched": 4780,
+   "missing": 220,
+   "failed_requests": 22,
+   "attempts": 611,
+   "seconds": 58.61,
+   "rate_per_s": 81.56,
+   "error_share": 0.0484,
+   "failed_by_status": {
+    "429": 184
+   }
+  },
+  "32": {
+   "start": 500000000,
+   "requested": 5000,
+   "fetched": 5000,
+   "missing": 0,
+   "failed_requests": 0,
+   "attempts": 507,
+   "seconds": 26.08,
+   "rate_per_s": 191.72,
+   "error_share": 0.0,
+   "failed_by_status": {
+    "429": 191
+   }
+  }
+ },
+ "chosen_workers": 32,
+ "phase_d_checkpoint_resume": {
+  "reference_fetched": 9080,
+  "pre_fetched": 4420,
+  "post_fetched": 4370,
+  "overlap_count": 0,
+  "union_fetched": 8790,
+  "union_equals_reference": false,
+  "no_gap_no_overlap": false,
+  "reference_stats": {
+   "start": 600000000,
+   "requested": 10000,
+   "fetched": 9080,
+   "missing": 920,
+   "failed_requests": 92,
+   "attempts": 1469,
+   "seconds": 98.05,
+   "rate_per_s": 92.61,
+   "error_share": 0.1012,
+   "failed_by_status": {
+    "429": 752
+   }
+  },
+  "pre_stats": {
+   "start": 600000000,
+   "requested": 5000,
+   "fetched": 4420,
+   "missing": 580,
+   "failed_requests": 58,
+   "attempts": 790,
+   "seconds": 57.09,
+   "rate_per_s": 77.42,
+   "error_share": 0.1276,
+   "failed_by_status": {
+    "429": 1100
+   }
+  },
+  "post_stats": {
+   "start": 600005000,
+   "requested": 5000,
+   "fetched": 4370,
+   "missing": 630,
+   "failed_requests": 63,
+   "attempts": 794,
+   "seconds": 59.98,
+   "rate_per_s": 72.86,
+   "error_share": 0.1386,
+   "failed_by_status": {
+    "429": 1457
+   }
+  }
+ },
+ "phase_c_main_span": {
+  "span": [
+   400000000,
+   400100000
+  ],
+  "segments": [
+   {
+    "start": 400000000,
+    "requested": 10000,
+    "fetched": 9080,
+    "missing": 920,
+    "failed_requests": 92,
+    "attempts": 1395,
+    "seconds": 95.8,
+    "rate_per_s": 94.78,
+    "error_share": 0.1012,
+    "failed_by_status": {
+     "429": 1944
+    },
+    "segment": 0
+   },
+   {
+    "start": 400010000,
+    "requested": 10000,
+    "fetched": 9390,
+    "missing": 610,
+    "failed_requests": 61,
+    "attempts": 1399,
+    "seconds": 86.14,
+    "rate_per_s": 109.0,
+    "error_share": 0.0671,
+    "failed_by_status": {
+     "429": 2404
+    },
+    "segment": 1
+   },
+   {
+    "start": 400020000,
+    "requested": 10000,
+    "fetched": 8740,
+    "missing": 1260,
+    "failed_requests": 126,
+    "attempts": 1581,
+    "seconds": 117.61,
+    "rate_per_s": 74.31,
+    "error_share": 0.1386,
+    "failed_by_status": {
+     "429": 3111
+    },
+    "segment": 2
+   },
+   {
+    "start": 400030000,
+    "requested": 10000,
+    "fetched": 8760,
+    "missing": 1240,
+    "failed_requests": 124,
+    "attempts": 1509,
+    "seconds": 117.17,
+    "rate_per_s": 74.77,
+    "error_share": 0.1364,
+    "failed_by_status": {
+     "429": 3744
+    },
+    "segment": 3
+   },
+   {
+    "start": 400040000,
+    "requested": 10000,
+    "fetched": 9380,
+    "missing": 620,
+    "failed_requests": 62,
+    "attempts": 1288,
+    "seconds": 66.46,
+    "rate_per_s": 141.14,
+    "error_share": 0.0682,
+    "failed_by_status": {
+     "429": 4094
+    },
+    "segment": 4
+   },
+   {
+    "start": 400050000,
+    "requested": 10000,
+    "fetched": 8740,
+    "missing": 1260,
+    "failed_requests": 126,
+    "attempts": 1579,
+    "seconds": 118.18,
+    "rate_per_s": 73.95,
+    "error_share": 0.1386,
+    "failed_by_status": {
+     "429": 4799
+    },
+    "segment": 5
+   },
+   {
+    "start": 400060000,
+    "requested": 10000,
+    "fetched": 8760,
+    "missing": 1240,
+    "failed_requests": 124,
+    "attempts": 1528,
+    "seconds": 116.53,
+    "rate_per_s": 75.18,
+    "error_share": 0.1364,
+    "failed_by_status": {
+     "429": 5451
+    },
+    "segment": 6
+   },
+   {
+    "start": 400070000,
+    "requested": 10000,
+    "fetched": 9440,
+    "missing": 560,
+    "failed_requests": 56,
+    "attempts": 1267,
+    "seconds": 63.08,
+    "rate_per_s": 149.66,
+    "error_share": 0.0616,
+    "failed_by_status": {
+     "429": 5774
+    },
+    "segment": 7
+   },
+   {
+    "start": 400080000,
+    "requested": 10000,
+    "fetched": 8760,
+    "missing": 1240,
+    "failed_requests": 124,
+    "attempts": 1586,
+    "seconds": 120.07,
+    "rate_per_s": 72.96,
+    "error_share": 0.1364,
+    "failed_by_status": {
+     "429": 6484
+    },
+    "segment": 8
+   },
+   {
+    "start": 400090000,
+    "requested": 10000,
+    "fetched": 8770,
+    "missing": 1230,
+    "failed_requests": 123,
+    "attempts": 1577,
+    "seconds": 118.08,
+    "rate_per_s": 74.27,
+    "error_share": 0.1353,
+    "failed_by_status": {
+     "429": 7184
+    },
+    "segment": 9
+   }
+  ],
+  "total_fetched": 89820,
+  "segments_completed": 10
+ },
+ "elapsed_seconds": 1689.1,
+ "ceiling_seconds": 7200
+}

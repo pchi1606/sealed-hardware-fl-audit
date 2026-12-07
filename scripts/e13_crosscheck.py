@@ -12,8 +12,8 @@ import base64, hashlib, json, random, re, subprocess, sys, time, urllib.request
 
 API = "https://rekor.sigstore.dev/api/v1"
 LOGID = "c0d23d6ad406973f9559f3ba2d1ca01f84147d8ffc5b8445c224f98b9591801d"
-PUBKEY = "/home/hatch/workspace/gap-papers/s3-sealed-audit/logs/rekor_pubkey.pem"
-REPO = "/home/hatch/workspace/gap-papers/s3-sealed-audit/code/cfc-repo"
+PUBKEY = "<withheld-local-path>/logs/rekor_pubkey.pem"
+REPO = "<withheld-local-path>/code/cfc-repo"
 TARGETS = {  # fingerprint prefix -> label
     "2bb537ad": "Private Compute Services policy (largest key)",
     "5aac231c": "Recorder policy",

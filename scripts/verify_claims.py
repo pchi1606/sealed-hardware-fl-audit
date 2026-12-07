@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Offline verifier for the S3 sealed-hardware audit headline claims.
 
-Author: Prabhu Rangaraju
+Author: Anonymous Author(s)
 
 Recomputes every headline number in the manuscript from the bundled raw
 artifacts in ../data/ (stdlib only -- no third-party dependencies) and

@@ -1,0 +1,33 @@
+{
+ "census_date": "2026-12-05",
+ "census_window": [
+  "2026-12-05",
+  "2026-12-05"
+ ],
+ "enumerated_total": 513599,
+ "finished_utc": "2026-12-05T05:04:20.524823+00:00",
+ "instrument": "PLAN-REVISION-v4 + Amendment 13",
+ "measured_rate_reference_per_s": 47.19,
+ "outcomes": {
+  "indeterminate": 0,
+  "not_served": 0,
+  "served": 513599
+ },
+ "outputs": [
+  "census-lists",
+  "entries",
+  "fresh_census_summary.json",
+  "keys.json",
+  "run.log",
+  "served_at_census.json",
+  "stage2-stats.json"
+ ],
+ "reconciliation": null,
+ "records_written": 513599,
+ "runner": "fresh_census.py",
+ "stage2_stats": {
+  "records": 513599,
+  "seconds": 11137.6,
+  "sessions": 2
+ }
+}

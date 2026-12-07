@@ -1,0 +1,27 @@
+{
+ "counts_by_key_prefix": {
+  "021205b2": 3,
+  "0b4fcf07": 47,
+  "2bb537ad": 410225,
+  "2c17376f": 0,
+  "30cab9ee": 0,
+  "3ebd2cd4": 34159,
+  "48877c9b": 0,
+  "49140964": 8,
+  "4d41c79b": 12077,
+  "5aac231c": 52098,
+  "8546b897": 46,
+  "927bca59": 0,
+  "98fc8ad4": 53,
+  "a19ea774": 85,
+  "aafd4d5a": 45,
+  "e40567d2": 0,
+  "e5b8b89b": 0,
+  "ea0d1f8f": 132,
+  "ee9911ad": 4621
+ },
+ "endpoint": "POST https://rekor.sigstore.dev/api/v1/index/retrieve",
+ "experiment": "E8 all-keys endorsement census, fresh run 2026-12-05 (Amendment 13)",
+ "note": "Per-entry records in entries/<prefix>.jsonl; stage 2 via POST /api/v1/log/entries/retrieve (entryUUIDs). Population identical to the 2026-11-04 census: the 19 endorsement keys of the filed reference values.",
+ "total_entries": 513599
+}
